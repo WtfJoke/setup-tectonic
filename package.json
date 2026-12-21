@@ -45,6 +45,6 @@
     "js-yaml": "5.5.1",
     "typescript": "7.0.2",
     "vitest": "4.1.12",
-    "webpack": "5.112.2"
+    "webpack": "5.113.0"
   }
 }
